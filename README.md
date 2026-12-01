@@ -84,7 +84,7 @@ Full recommendation: [results/recommendation.md](results/recommendation.md)
 
 ## Cost
 
-The Knowledge Base used Amazon OpenSearch Serverless as its vector store. OpenSearch Serverless bills every hour a collection exists, even when idle, so I did the lab in one sitting: the collection ran for about 3 hours 20 minutes, then everything was deleted and the deletion confirmed with the AWS CLI.
+The Knowledge Base used Amazon OpenSearch Serverless as its vector store. OpenSearch Serverless bills every hour a collection exists, even when idle, so I did the lab in one sitting: the collection ran for about 3 hours 20 minutes and cost $0.49, then everything was deleted and the deletion confirmed with the AWS CLI.
 
 ## What I'd change for production
 
