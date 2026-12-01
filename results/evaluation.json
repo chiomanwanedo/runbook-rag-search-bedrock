@@ -1,0 +1,61 @@
+[
+ {
+  "chunking": "default",
+  "search": "semantic",
+  "top1": 12,
+  "top3": 13,
+  "of": 14,
+  "wrong_top1": [
+   "Q11",
+   "Q12"
+  ]
+ },
+ {
+  "chunking": "default",
+  "search": "hybrid",
+  "top1": 13,
+  "top3": 14,
+  "of": 14,
+  "wrong_top1": [
+   "Q2"
+  ]
+ },
+ {
+  "chunking": "hier",
+  "search": "semantic",
+  "top1": 12,
+  "top3": 13,
+  "of": 14,
+  "wrong_top1": [
+   "Q11",
+   "Q12"
+  ]
+ },
+ {
+  "chunking": "hier",
+  "search": "hybrid",
+  "top1": 14,
+  "top3": 14,
+  "of": 14,
+  "wrong_top1": []
+ },
+ {
+  "chunking": "none",
+  "search": "semantic",
+  "top1": 12,
+  "top3": 13,
+  "of": 14,
+  "wrong_top1": [
+   "Q11",
+   "Q12"
+  ]
+ },
+ {
+  "chunking": "none",
+  "search": "hybrid",
+  "top1": 14,
+  "top3": 14,
+  "of": 14,
+  "wrong_top1": []
+ }
+]
